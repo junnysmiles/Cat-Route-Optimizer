@@ -31,7 +31,11 @@ export default function CatForm({
 }: CatFormProps) {
   return (
     <Paper elevation={2} sx={{ p: 3, mb: 3, border: '1px solid #edf2f7' }}>
-      <Typography variant="h6" gutterBottom display="flex" alignItems="center" gap={1} color="#2c3e50">
+      <Typography 
+        variant="h6" 
+        gutterBottom 
+        sx={{ display: "flex", alignItems: "center", gap: 1, color: "#2c3e50"}}
+      >
         <AddLocationAltIcon color="secondary" /> Add Cat to the Map
       </Typography>
       <Box component="form" onSubmit={handleAddCat} sx={{ display: 'flex', flexDirection: 'column', gap: 2, mt: 2 }}>
