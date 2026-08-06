@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { useCatRoute } from '@/hooks/useCatRoute';
-import Header from '@/components/Header/header';
+import Header from '@/components/header/header';
 import CatForm from '@/components/CatForm';
 import CatList from '@/components/CatList';
 import MapCanvas from '@/components/MapCanvas';
