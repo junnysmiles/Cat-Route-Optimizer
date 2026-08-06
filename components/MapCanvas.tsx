@@ -8,10 +8,14 @@ interface MapCanvasProps {
 export default function MapCanvas({ canvasRef }: MapCanvasProps) {
   return (
     <Paper elevation={2} sx={{ p: 3, mb: 3, border: '1px solid #edf2f7', textAlign: 'center' }}>
-      <Typography variant="h6" gutterBottom textAlign="left" color="#2c3e50" fontWeight="bold">
-        Neighborhood Map
+      <Typography 
+        variant="h6" 
+        gutterBottom 
+        sx={{ textAlign: "left", color: "#2c3e50", fontWeight: "bold" }}
+      >
+        Neighborhood Graph Map
       </Typography>
-      <Box display="flex" justifyContent="center" mt={2}>
+      <Box sx={{display: "flex", justifyContent: "center",  mt: 2}}>
         <canvas
           ref={canvasRef}
           width={650}

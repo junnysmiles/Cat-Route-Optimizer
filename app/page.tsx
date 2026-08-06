@@ -33,9 +33,9 @@ export default function CatRouteApp() {
     <Container maxWidth="xl" sx={{ py: 4 }}>
       {/* Header */}
       <Header />
-      <Grid container spacing={3} alignItems="flex-start">
+      <Grid container spacing={3} sx={{ alignItems: 'flex-start' }}>
         {/* Left Column: Add Cat Form & Pending Cat List */}
-        <Grid item xs={12} lg={5}>
+        <Grid size={{ xs: 12, lg: 5 }}>
           <CatForm
             name={name}
             setName={setName}
@@ -58,7 +58,7 @@ export default function CatRouteApp() {
         </Grid>
 
         {/* Right Column: Canvas Map + Route Terminal Log */}
-        <Grid item xs={12} lg={7} sx={{ position: { lg: 'sticky' }, top: { lg: 24 } }}>
+        <Grid size={{ xs: 12, lg: 7 }} sx={{ position: { lg: 'sticky' }, top: { lg: 24 } }}>
           {/* Neighbourhood Map Canvas & Route Log Terminal Output */}
           <MapCanvas canvasRef={canvasRef} />
           <RouteLog logs={logs} />

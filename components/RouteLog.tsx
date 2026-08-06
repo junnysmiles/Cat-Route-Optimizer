@@ -18,7 +18,11 @@ export default function RouteLog({ logs }: RouteLogProps) {
         color: '#a0aec0',
       }}
     >
-      <Typography variant="h6" gutterBottom display="flex" alignItems="center" gap={1} color="white">
+      <Typography 
+        variant="h6" 
+        gutterBottom 
+        sx={{display: "flex", alignItems: "center", gap: 1, color: "white"}}
+        >
         <TerminalIcon /> Route Log Output
       </Typography>
       <Box sx={{ fontFamily: 'monospace', minHeight: '120px', maxHeight: '180px', overflowY: 'auto', pt: 1 }}>
@@ -28,7 +32,7 @@ export default function RouteLog({ logs }: RouteLogProps) {
           </Typography>
         ) : (
           logs.map((log, idx) => (
-            <Box key={idx} mb={1}>
+            <Box key={idx} sx={{mb:1}}>
               <Typography
                 variant="body2"
                 sx={{
@@ -39,7 +43,7 @@ export default function RouteLog({ logs }: RouteLogProps) {
                 {log.text}
               </Typography>
               {log.subtext && (
-                <Typography variant="caption" color="#a0aec0" display="block">
+                <Typography variant="caption" sx={{color: "#a0aec0", display: "block"}}>
                   {log.subtext} {log.distance && `(${log.distance}m)`}
                 </Typography>
               )}

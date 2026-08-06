@@ -45,8 +45,12 @@ export default function CatList({
 
   return (
     <Paper elevation={2} sx={{ p: 3, border: '1px solid #edf2f7' }}>
-      <Box display="flex" justifyContent="space-between" alignItems="center" mb={2}>
-        <Typography variant="h6" display="flex" alignItems="center" gap={1} color="#2c3e50">
+      <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 2 }}>
+        <Typography 
+          variant="h6"
+          component="h2"
+          sx={{ display: 'flex', alignItems: 'center', gap: 1, color: '#2c3e50' }}
+        >
           <FormatListNumberedIcon color="primary" /> Pending Visits ({catVisits.length})
         </Typography>
         <Button
@@ -84,8 +88,8 @@ export default function CatList({
               >
                 <ListItemText
                   primary={
-                    <Box display="flex" alignItems="center" gap={1}>
-                      <Typography fontWeight="bold">{cat.name}</Typography>
+                    <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
+                      <Typography sx={{ fontWeight: 'bold' }}>{cat.name}</Typography>
                       <Chip
                         label={`Urgency ${cat.urgency}`}
                         size="small"
