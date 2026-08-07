@@ -51,7 +51,7 @@ export default function CatList({
           component="h2"
           sx={{ display: 'flex', alignItems: 'center', gap: 1, color: '#2c3e50' }}
         >
-          <FormatListNumberedIcon color="primary" /> Pending Visits ({catVisits.length})
+          <FormatListNumberedIcon color="secondary" /> Pending Visits ({catVisits.length})
         </Typography>
         <Button
           size="small"
@@ -66,7 +66,7 @@ export default function CatList({
 
       {catVisits.length === 0 ? (
         <Typography variant="body2" color="text.secondary" sx={{ py: 2, textAlign: 'center' }}>
-          No visits added yet. Add a cat to calculate the optimal caregiver route.
+          No visits added yet. Add a cat to calculate the optimal pet-sitter route.
         </Typography>
       ) : (
         <List disablePadding>
@@ -88,7 +88,7 @@ export default function CatList({
               >
                 <ListItemText
                   primary={
-                    <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
+                    <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, mb: 1 }}>
                       <Typography sx={{ fontWeight: 'bold' }}>{cat.name}</Typography>
                       <Chip
                         label={`Urgency ${cat.urgency}`}
@@ -113,7 +113,7 @@ export default function CatList({
       <Box sx={{ mt: 3 }}>
         <Button
           variant="contained"
-          color="primary"
+          color="secondary"
           fullWidth
           size="large"
           startIcon={<PlayArrowIcon />}
