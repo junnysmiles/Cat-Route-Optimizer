@@ -94,7 +94,6 @@ export default function CatList({
                         label={`Urgency ${cat.urgency}`}
                         size="small"
                         color={getUrgencyColor(cat.urgency)}
-                        variant="outlined"
                       />
                     </Box>
                   }
